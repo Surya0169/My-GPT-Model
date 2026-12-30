@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+node_modules/
+checkpoints/
+backups/
+data/
+*.pt
+.env*
+.DS_Store
