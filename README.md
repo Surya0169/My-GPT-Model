@@ -1,5 +1,7 @@
 # GPT from Scratch
 
+![Chat demo](demo.png)
+
 A character-level transformer language model in PyTorch, with a FastAPI server and a React chat interface.
 
 ## Model and training
