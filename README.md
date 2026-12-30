@@ -40,3 +40,8 @@ uvicorn app:app --reload
 ```bash
 cd gpt-chat && npm install && npm run dev
 ```
+
+## Limitations and next steps
+- Character-level model: it continues text and does not answer questions
+- Sentences are often incoherent and some words are invented
+- Next: compare a BPE tokenizer and different model sizes
