@@ -1,9 +1,9 @@
 import { useState, useRef, useEffect } from "react";
 
 const SUGGESTIONS = [
-  "Explain quantum computing simply",
-  "Write a Python function to sort a list",
-  "Summarize the history of AI",
+  "Once upon a time",
+  "One day, Lily went to the",
+  "Tom found a little",
 ];
 
 const fonts = `@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');`;
@@ -327,6 +327,7 @@ const styles = `
   .typing-dots span { background: #d4af37; }
   .input-box { background: #141414; border-color: #8a701f; }
   .input-box:focus-within { border-color: #d4af37; }
+  .input-hint { color: #8a701f; }
 `;
 
 export default function App() {
@@ -369,7 +370,7 @@ export default function App() {
         body: JSON.stringify({ text: userText }),
       });
       const data = await res.json();
-      setMessages((prev) => [...prev, { role: "ai", text: data.response || "No response received." }]);
+      setMessages((prev) => [...prev, { role: "ai", text: (data.response || "").split("<|endoftext|>").find((t) => t.trim()) || "No response received." }]);
     } catch {
       setMessages((prev) => [
         ...prev,
