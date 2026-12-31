@@ -310,6 +310,23 @@ const styles = `
     color: rgba(255,255,255,0.18);
     font-family: 'Syne', sans-serif;
   }
+
+  /* Gold and black theme */
+  #root { width: 100%; border: none; background: #000; }
+  body, .chat-area, .input-wrap { background: #0a0a0a; color: #f5ecd0; }
+  .topbar { background: #000; border-bottom: 1px solid #5c4a14; }
+  .model-pill, .new-chat-btn, .chip { background: #141414; border-color: #8a701f; color: #d4af37; }
+  .new-chat-btn:hover, .chip:hover { background: #d4af37; color: #000; }
+  .status-dot { background: #d4af37; }
+  .welcome-logo, .avatar.ai, .send-btn { background: #d4af37; color: #000; }
+  .welcome h1 { color: #d4af37; }
+  .bubble { text-align: left; }
+  .bubble.ai { background: #141414; border-color: #5c4a14; color: #f5ecd0; }
+  .bubble.user { background: #d4af37; color: #000; }
+  .avatar.user-av { background: #141414; color: #d4af37; border-color: #d4af37; }
+  .typing-dots span { background: #d4af37; }
+  .input-box { background: #141414; border-color: #8a701f; }
+  .input-box:focus-within { border-color: #d4af37; }
 `;
 
 export default function App() {
