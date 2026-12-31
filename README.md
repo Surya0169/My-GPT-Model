@@ -47,3 +47,11 @@ cd gpt-chat && npm install && npm run dev
 - Character-level model: it continues text and does not answer questions
 - Sentences are often incoherent and some words are invented
 - Next: compare a BPE tokenizer and different model sizes
+
+## Tokenizer comparison
+| Model | Parameters | Bits per character |
+|---|---:|---:|
+| Character | 10.8M | 1.414 |
+| BPE (vocab 2000) | 12.3M | 0.977 |
+
+Measured on the same 200,000 validation characters. Both ran 3,000 steps at batch 32 and context 256 tokens, so the BPE model saw about 3.6x more text. BPE uses the Hugging Face `tokenizers` library.
